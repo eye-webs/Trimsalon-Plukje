@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap");
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#1d2b29;font:17px/1.7 Inter,sans-serif}
 h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;color:#16322F;line-height:1.15;margin:0 0 16px}
@@ -28,3 +29,26 @@ main>section.r{align-items:center;gap:56px}
 main>section:last-child:not(.r)>p{max-width:640px;margin:auto}
 .donker{background:#16322F;color:#EEF3EF;font-size:14px}
 .donker .w{padding-top:32px;padding-bottom:32px;text-align:center}
+body{background:#FBFAF7;color:#2a302d;font:300 16px/1.65 Jost,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;color:#10251f}
+h1{font-size:clamp(36px,4.5vw,52px)}h2{font-size:34px;margin-bottom:24px}h3{font-size:24px;margin-bottom:12px}
+p{margin-bottom:18px}
+.w{max-width:1040px;padding:44px 24px}
+main>section:first-child{padding-top:32px}
+main>section:nth-child(even){background:#F1EEE7;padding-left:max(24px,calc(50% - 496px));padding-right:max(24px,calc(50% - 496px))}
+nav.w{padding-top:12px;padding-bottom:12px;border-bottom:1px solid #d8cba9}
+#naam img{height:50px}
+#menu{gap:4px 22px;font-weight:400;font-size:14px;letter-spacing:.04em}
+#menu a{border-width:1px}
+#menu a:hover,#menu a[aria-current]{border-color:#A8874A}
+main>section.r{gap:40px}
+.f{height:380px;border-radius:2px}
+.boog{border-radius:200px 200px 2px 2px}
+.knop{background:#10251f;color:#F3E7C9;border:1px solid #A8874A;border-radius:2px;padding:10px 26px;font-weight:400;letter-spacing:.06em}
+.knop:hover{background:#1f3d34}
+section>.r{gap:20px}
+.kaart{border-color:#e2d8bd;border-radius:2px;padding:0 20px 20px;align-items:center;text-align:center}
+.kaart .f{height:190px;width:calc(100% + 40px);margin:0 -20px 16px}
+.g{gap:10px}.g .f{height:260px}
+.donker{background:#10251f;color:#E7D9B5;border-top:2px solid #A8874A}
+.donker .w{padding-top:22px;padding-bottom:22px}

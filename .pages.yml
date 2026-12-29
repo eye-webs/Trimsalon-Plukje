@@ -19,8 +19,8 @@ content:
           - {name: titel, label: Kop, type: string}
           - {name: foto, label: Eigen foto, type: image}
           - {name: stock, type: string, hidden: true}
-          - {name: tekst, label: Tekst, type: text}
-      - {name: huisregels, label: Huisregels, type: text}
+          - {name: tekst, label: Tekst, type: rich-text, options: {format: html}}
+      - {name: huisregels, label: Huisregels, type: rich-text, options: {format: html}}
       - name: galerij
         label: Fotogalerij
         type: object

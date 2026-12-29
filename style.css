@@ -52,3 +52,8 @@ section>.r{gap:20px}
 .g{gap:10px}.g .f{height:260px}
 .donker{background:#10251f;color:#E7D9B5;border-top:2px solid #A8874A}
 .donker .w{padding-top:22px;padding-bottom:22px}
+
+.tekst{margin:0 0 24px;overflow-wrap:anywhere}
+.tekst p{margin:0 0 16px}
+.tekst h1,.tekst h2{font-size:1.8rem;margin:24px 0 8px}
+.tekst h3,.tekst h4{font-size:1.35rem;margin:16px 0 8px}

@@ -9,14 +9,14 @@ fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
   const kop=el('section','w r'),t=el('div');
   t.append(el('h1','',p.titel),el('p','',p.tekst));
   if(p.slug!=='contact')t.append(link('contact','Maak een afspraak','knop'));
-  kop.append(t);if(p.foto)kop.append(foto(p.foto,p.slug==='home'?'boog':''));
+  kop.append(t);if(p.foto||p.stock)kop.append(foto(p.foto||p.stock,p.slug==='home'?'boog':''));
   m.replaceChildren(kop);
   const blok=(titel,kind)=>{const s=el('section','w');if(titel)s.append(el('h2','',titel));s.append(kind);m.append(s)};
   if(p.slug==='home'||p.slug==='behandelingen'){const r=el('div','r');
-   C.paginas.filter(q=>['puppy','trimbeurt','overige'].includes(q.slug)).forEach(q=>{const k=el('div','kaart');k.append(foto(q.foto),el('h3','',q.titel),link(q.slug,'Lees meer','knop'));r.append(k)});
+   C.paginas.filter(q=>['puppy','trimbeurt','overige'].includes(q.slug)).forEach(q=>{const k=el('div','kaart');k.append(foto(q.foto||q.stock),el('h3','',q.titel),link(q.slug,'Lees meer','knop'));r.append(k)});
    blok('Behandelingen',r)}
   if(p.slug==='home')blok('Huisregels',el('p','',C.huisregels));
-  if(p.slug==='fotos'){const g=el('div','g');C.galerij.forEach(x=>g.append(foto(x.foto)));blok('',g)}
+  if(p.slug==='fotos'){const g=el('div','g');C.galerij.forEach(x=>g.append(foto(x.foto||x.stock)));blok('',g)}
   scrollTo(0,0);
  }
  toon();

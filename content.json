@@ -5,36 +5,41 @@
    "slug": "home",
    "menu": "Home",
    "titel": "Fris geknipt, rustig geholpen",
-   "foto": "https://images.pexels.com/photos/19145874/pexels-photo-19145874.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben Noor en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter."
+   "foto": "",
+   "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben Noor en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter.",
+   "stock": "https://images.pexels.com/photos/19145874/pexels-photo-19145874.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
    "slug": "behandelingen",
    "menu": "Behandelingen",
    "titel": "Behandelingen",
-   "foto": "https://images.pexels.com/photos/6131149/pexels-photo-6131149.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Elke hond is anders. Daarom stemmen we de verzorging af op vacht en karakter. Kies hieronder een behandeling."
+   "foto": "",
+   "tekst": "Elke hond is anders. Daarom stemmen we de verzorging af op vacht en karakter. Kies hieronder een behandeling.",
+   "stock": "https://images.pexels.com/photos/6131149/pexels-photo-6131149.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
    "slug": "puppy",
    "menu": "Puppygewenning",
    "titel": "Puppygewenning",
-   "foto": "https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.\n\nPrijs: [PRIJS]"
+   "foto": "",
+   "tekst": "Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.\n\nPrijs: [PRIJS]",
+   "stock": "https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
    "slug": "trimbeurt",
    "menu": "Volledige trimbeurt",
    "titel": "Volledige trimbeurt",
-   "foto": "https://images.pexels.com/photos/6131580/pexels-photo-6131580.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.\n\nPrijs: vanaf [PRIJS], afhankelijk van grootte en vacht."
+   "foto": "",
+   "tekst": "Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.\n\nPrijs: vanaf [PRIJS], afhankelijk van grootte en vacht.",
+   "stock": "https://images.pexels.com/photos/6131580/pexels-photo-6131580.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
    "slug": "overige",
    "menu": "Losse behandelingen",
    "titel": "Losse behandelingen",
-   "foto": "https://images.pexels.com/photos/6131161/pexels-photo-6131161.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Wassen en drogen: [PRIJS]\nOntwollen: [PRIJS]\nOntklitten: [PRIJS]\nNagels knippen: [PRIJS]"
+   "foto": "",
+   "tekst": "Wassen en drogen: [PRIJS]\nOntwollen: [PRIJS]\nOntklitten: [PRIJS]\nNagels knippen: [PRIJS]",
+   "stock": "https://images.pexels.com/photos/6131161/pexels-photo-6131161.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
    "slug": "fotos",
@@ -47,8 +52,9 @@
    "slug": "contact",
    "menu": "Contact",
    "titel": "Contact",
-   "foto": "https://images.pexels.com/photos/28730603/pexels-photo-28730603.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Adres: Voorbeeldstraat 12, 1234 AB Voorbeelddorp\nTelefoon: 06 00 00 00 00\nE-mail: info@salonplukje.example\n\nOpeningstijden: dinsdag t/m zaterdag van 9.00 tot 17.00 uur"
+   "foto": "",
+   "tekst": "Adres: Voorbeeldstraat 12, 1234 AB Voorbeelddorp\nTelefoon: 06 00 00 00 00\nE-mail: info@salonplukje.example\n\nOpeningstijden: dinsdag t/m zaterdag van 9.00 tot 17.00 uur",
+   "stock": "https://images.pexels.com/photos/28730603/pexels-photo-28730603.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
    "slug": "voorwaarden",
@@ -61,22 +67,28 @@
  "huisregels": "Kom op het afgesproken tijdstip.\nLaat je hond vooraf goed uit.\nMeld gezondheids- of gedragsproblemen.\nBreng je hond vlooienvrij.\nAnnuleren kan tot 24 uur van tevoren.",
  "galerij": [
   {
-   "foto": "https://images.pexels.com/photos/21952862/pexels-photo-21952862.jpeg?auto=compress&cs=tinysrgb&w=1200"
+   "foto": "",
+   "stock": "https://images.pexels.com/photos/21952862/pexels-photo-21952862.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
-   "foto": "https://images.pexels.com/photos/19145879/pexels-photo-19145879.jpeg?auto=compress&cs=tinysrgb&w=1200"
+   "foto": "",
+   "stock": "https://images.pexels.com/photos/19145879/pexels-photo-19145879.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
-   "foto": "https://images.pexels.com/photos/23542061/pexels-photo-23542061.jpeg?auto=compress&cs=tinysrgb&w=1200"
+   "foto": "",
+   "stock": "https://images.pexels.com/photos/23542061/pexels-photo-23542061.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
-   "foto": "https://images.pexels.com/photos/8530860/pexels-photo-8530860.jpeg?auto=compress&cs=tinysrgb&w=1200"
+   "foto": "",
+   "stock": "https://images.pexels.com/photos/8530860/pexels-photo-8530860.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
-   "foto": "https://images.pexels.com/photos/12283472/pexels-photo-12283472.jpeg?auto=compress&cs=tinysrgb&w=1200"
+   "foto": "",
+   "stock": "https://images.pexels.com/photos/12283472/pexels-photo-12283472.jpeg?auto=compress&cs=tinysrgb&w=1200"
   },
   {
-   "foto": "https://images.pexels.com/photos/19145894/pexels-photo-19145894.jpeg?auto=compress&cs=tinysrgb&w=1200"
+   "foto": "",
+   "stock": "https://images.pexels.com/photos/19145894/pexels-photo-19145894.jpeg?auto=compress&cs=tinysrgb&w=1200"
   }
  ]
 }

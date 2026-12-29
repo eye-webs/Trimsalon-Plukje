@@ -20,14 +20,14 @@
       "menu": "Puppygewenning",
       "titel": "Puppygewenning",
       "foto": "images/puppy.avif",
-      "tekst": "<p>Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.</p><p><strong>Wennen, geen volledige knipbeurt</strong><br>Een puppybeurt is bedoeld om rustig te wennen. Je pup krijgt geen volledige scheer- of knipbeurt, want dat vraagt nog te veel geduld van zo’n jonge hond.</p><p><strong>Tot welke leeftijd?</strong><br>Het puppytarief geldt tot en met 20 weken. Daarna begint de puppyvacht te wisselen en geldt het reguliere tarief.</p><p>Prijs puppybeurt: gratis - € 50,-</p>"
+      "tekst": "<p>Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.</p><p><strong>Wennen, geen volledige knipbeurt</strong><br>Een puppybeurt is bedoeld om rustig te wennen. Je pup krijgt geen volledige scheer- of knipbeurt, want dat vraagt nog te veel geduld van zo’n jonge hond.</p><p><strong>Tot welke leeftijd?</strong><br>Het puppytarief geldt tot en met 20 weken. Daarna begint de puppyvacht te wisselen en geldt het reguliere tarief.</p><p>Prijs puppybeurt: [PRIJS]</p>"
     },
     {
       "slug": "trimbeurt",
       "menu": "Volledige trimbeurt",
       "titel": "Volledige trimbeurt",
       "foto": "images/trimbeurt.avif",
-      "tekst": "<p>Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.</p><p>Prijs: vanaf [PRIJS], afhankelijk van grootte en vacht.</p>"
+      "tekst": "<p>Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.</p><p>De prijs hangt af van de grootte en de vacht van je hond. Hieronder vind je onze richtprijzen.</p><p><strong>Kleine kortharige hond</strong>: € 45 – € 65<br>Bijvoorbeeld Jack Russell (korthaar), Teckel (korthaar), Chihuahua en Mopshond.</p><p><strong>Kleine langharige hond of knipvacht</strong>: € 70 – € 95<br>Bijvoorbeeld Maltezer, Shih Tzu, Yorkshire Terriër en Pomeriaan.</p><p><strong>Middelgrote hond</strong>: € 75 – € 115<br>Bijvoorbeeld Cocker Spaniël, Kooikerhondje, Labrador en Schapendoes.</p><p><strong>Grote hond of dubbele vacht</strong>: € 100 – € 150<br>Bijvoorbeeld Golden Retriever, Berner Sennen, Herdershond en Akita.</p><p><strong>Doodles en poedels (krulvacht)</strong>: € 85 – € 160<br>Van Toy Poedel (vanaf € 85) tot grote Labradoodle (vanaf € 150).</p><p><strong>Plukvacht (ruwhaar)</strong>: € 90 – € 140<br>Bijvoorbeeld ruwharige Teckel, Border Terriër en West Highland White Terriër. Vaak op uurbasis.</p><p>Twijfel je in welke groep je hond valt? Neem gerust contact op.</p>"
     },
     {
       "slug": "overige",

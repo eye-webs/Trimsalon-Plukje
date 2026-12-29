@@ -57,3 +57,4 @@ section>.r{gap:20px}
 .tekst p{margin:0 0 16px}
 .tekst h1,.tekst h2{font-size:1.8rem;margin:24px 0 8px}
 .tekst h3,.tekst h4{font-size:1.35rem;margin:16px 0 8px}
+.tekst big{font-size:1.35em}

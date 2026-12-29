@@ -1,5 +1,5 @@
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
-const TAGS=['P','BR','STRONG','B','EM','I','U','S','H1','H2','H3','H4','UL','OL','LI','BLOCKQUOTE','A'];
+const TAGS=['BIG','P','BR','STRONG','B','EM','I','U','S','H1','H2','H3','H4','UL','OL','LI','BLOCKQUOTE','A'];
 const opmaak=h=>{const d=el('div','tekst');
  const kopie=(van,naar)=>van.childNodes.forEach(n=>{
   if(n.nodeType===3){naar.append(n.textContent);return}
@@ -8,7 +8,7 @@ const opmaak=h=>{const d=el('div','tekst');
   const e=el(n.tagName.toLowerCase()),u=n.getAttribute('href');
   if(u&&/^(https?:|mailto:|tel:|[a-z-]+\.html)/i.test(u))e.href=u;
   kopie(n,e);naar.append(e)});
- kopie(new DOMParser().parseFromString(h||'','text/html').body,d);return d};
+ kopie(new DOMParser().parseFromString((h||'').replace(/\[groot\](.*?)\[\/groot\]/gi,'<big>$1</big>'),'text/html').body,d);return d};
 const foto=(u,c)=>{const e=el('img','f '+(c||''));e.alt='';e.referrerPolicy='no-referrer';if(u)e.src=u;return e};
 const link=(h,x,c)=>{const a=el('a',c,x);a.href=h==='home'?'index.html':h+'.html';return a};
 fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{

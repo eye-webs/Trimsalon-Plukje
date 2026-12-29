@@ -42,7 +42,7 @@ nav.w{padding-top:12px;padding-bottom:12px;border-bottom:1px solid #d8cba9}
 #menu a{border-width:1px}
 #menu a:hover,#menu a[aria-current]{border-color:#A8874A}
 main>section.r{gap:40px}
-.f{height:380px;border-radius:2px}
+.f{height:380px;border-radius:2px} 
 .boog{border-radius:200px 200px 2px 2px}
 .knop{background:#10251f;color:#F3E7C9;border:1px solid #A8874A;border-radius:2px;padding:10px 26px;font-weight:400;letter-spacing:.06em}
 .knop:hover{background:#1f3d34}

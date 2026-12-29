@@ -1,80 +1,94 @@
 {
-  "naam": "Salon Plukje",
-  "paginas": [
-    {
-      "slug": "home",
-      "menu": "Home",
-      "titel": "Fris geknipt, rustig geholpen",
-      "foto": "images/home.avif",
-      "tekst": "<p>Welkom bij [groot]Salon Plukje[/groot], een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.</p><p>Even voorstellen: ik ben Noor en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter.</p>"
-    },
-    {
-      "slug": "behandelingen",
-      "menu": "Behandelingen",
-      "titel": "Behandelingen",
-      "foto": "images/behandelingen.avif",
-      "tekst": "<p>Elke hond is anders. Daarom stemmen we de verzorging af op vacht en karakter. Kies hieronder een behandeling.</p>"
-    },
-    {
-      "slug": "puppy",
-      "menu": "Puppygewenning",
-      "titel": "Puppygewenning",
-      "foto": "images/puppy.avif",
-      "tekst": "<p>Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.</p><p>Prijs: [PRIJS]</p>"
-    },
-    {
-      "slug": "trimbeurt",
-      "menu": "Volledige trimbeurt",
-      "titel": "Volledige trimbeurt",
-      "foto": "images/trimbeurt.avif",
-      "tekst": "<p>Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.</p><p>Prijs: vanaf [PRIJS], afhankelijk van grootte en vacht.</p>"
-    },
-    {
-      "slug": "overige",
-      "menu": "Losse behandelingen",
-      "titel": "Losse behandelingen",
-      "foto": "images/overige.avif",
-      "tekst": "<p>Dit zijn richtprijzen.</p><p><strong>Wassen en drogen: </strong>€ 40 – € 90<strong><br>Kleine hond: </strong>ca. € 40 – € 55<strong><br>Middelgrote hond: </strong>ca. € 50 – € 75<strong><br>Grote of XXL hond</strong>: ca. € 65 – € 90<br>Langharige rassen zitten meestal aan de bovenkant.</p><p><strong>Ontwollen</strong>: € 55 – € 110<br>Meestal in combinatie met een was- en blaasbeurt. Bij zeer grote rassen of veel onderwol geldt vaak een uurtarief van € 50 – € 70.</p><p><strong>Ontklitten</strong>: € 10 – € 17,50 per 15 minuten<br>Meestal als toeslag bovenop een behandeling. Bij ernstige vervilting scheren we de vacht meestal, voor het welzijn van je hond.</p><p><strong>Nagels knippen</strong>: € 10 – € 15<br>Als losse behandeling. Bij een volledige trim- of wasbeurt zit dit bijna altijd bij de prijs in.</p>"
-    },
-    {
-      "slug": "fotos",
-      "menu": "Foto's",
-      "titel": "Foto's",
-      "tekst": "<p>Een kijkje in de salon.</p>"
-    },
-    {
-      "slug": "contact",
-      "menu": "Contact",
-      "titel": "Contact",
-      "foto": "images/contact.avif",
-      "tekst": "<p>Adres: Voorbeeldstraat 12, 1234 AB Voorbeelddorp<br>Telefoon: 06 00 00 00 00<br>E-mail: info@salonplukje.example</p><p>Openingstijden: dinsdag t/m zaterdag van 9.00 tot 17.00 uur</p>"
-    },
-    {
-      "slug": "voorwaarden",
-      "menu": "Voorwaarden",
-      "titel": "Algemene voorwaarden",
-      "tekst": "<p>Concept, controleer en pas aan vóór gebruik.</p><p>Afspraken: kom op tijd. Annuleren kan kosteloos tot 24 uur van tevoren; daarna kan een deel van het tarief worden berekend.</p><p>Gezondheid en gedrag: meld vooraf medische klachten, huidproblemen, loopsheid of bijtgedrag.</p><p>Vacht: bij ernstige klitten kan kort scheren nodig zijn. Dat gebeurt in overleg en kan extra kosten.</p><p>Vlooien: bij vlooien kunnen kosten voor ontsmetting worden berekend.</p>"
-    }
-  ],
-  "huisregels": "<p>Kom op het afgesproken tijdstip.<br>Laat je hond vooraf goed uit.<br>Meld gezondheids- of gedragsproblemen.<br>Breng je hond vlooienvrij.<br>Annuleren kan tot 24 uur van tevoren.</p>",
-  "galerij": [
-    {
-      "foto": "images/galerij-1.avif"
-    },
-    {
-      "foto": "images/galerij-2.avif"
-    },
-    {
-      "foto": "images/galerij-3.avif"
-    },
-    {
-      "foto": "images/galerij-4.avif"
-    },
-    {
-      "foto": "images/galerij-5.avif"
-    },
-    {
-      "foto": "images/galerij-6.avif"
-    }
-  ]
+ "naam": "Salon Plukje",
+ "paginas": [
+  {
+   "slug": "home",
+   "menu": "Home",
+   "titel": "Fris geknipt, rustig geholpen",
+   "foto": "images/home.avif",
+   "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben Noor en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter.",
+   "stock": ""
+  },
+  {
+   "slug": "behandelingen",
+   "menu": "Behandelingen",
+   "titel": "Behandelingen",
+   "foto": "images/behandelingen.avif",
+   "tekst": "Elke hond is anders. Daarom stemmen we de verzorging af op vacht en karakter. Kies hieronder een behandeling.",
+   "stock": ""
+  },
+  {
+   "slug": "puppy",
+   "menu": "Puppygewenning",
+   "titel": "Puppygewenning",
+   "foto": "images/puppy.avif",
+   "tekst": "Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.\n\nPrijs: [PRIJS]",
+   "stock": ""
+  },
+  {
+   "slug": "trimbeurt",
+   "menu": "Volledige trimbeurt",
+   "titel": "Volledige trimbeurt",
+   "foto": "images/trimbeurt.avif",
+   "tekst": "Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.\n\nPrijs: vanaf [PRIJS], afhankelijk van grootte en vacht.",
+   "stock": ""
+  },
+  {
+   "slug": "overige",
+   "menu": "Losse behandelingen",
+   "titel": "Losse behandelingen",
+   "foto": "images/overige.avif",
+   "tekst": "Dit zijn richtprijzen.\n\nWassen en drogen: € 40 – € 90\nKleine hond: ca. € 40 – € 55\nMiddelgrote hond: ca. € 50 – € 75\nGrote of XXL hond: ca. € 65 – € 90\nLangharige rassen zitten meestal aan de bovenkant.\n\nOntwollen: € 55 – € 110\nMeestal in combinatie met een was- en blaasbeurt. Bij zeer grote rassen of veel onderwol geldt vaak een uurtarief van € 50 – € 70.\n\nOntklitten: € 10 – € 17,50 per 15 minuten\nMeestal als toeslag bovenop een behandeling. Bij ernstige vervilting scheren we de vacht meestal, voor het welzijn van je hond.\n\nNagels knippen: € 10 – € 15\nAls losse behandeling. Bij een volledige trim- of wasbeurt zit dit bijna altijd bij de prijs in.",
+   "stock": ""
+  },
+  {
+   "slug": "fotos",
+   "menu": "Foto's",
+   "titel": "Foto's",
+   "foto": "",
+   "tekst": "Een kijkje in de salon."
+  },
+  {
+   "slug": "contact",
+   "menu": "Contact",
+   "titel": "Contact",
+   "foto": "images/contact.avif",
+   "tekst": "Adres: Voorbeeldstraat 12, 1234 AB Voorbeelddorp\nTelefoon: 06 00 00 00 00\nE-mail: info@salonplukje.example\n\nOpeningstijden: dinsdag t/m zaterdag van 9.00 tot 17.00 uur",
+   "stock": ""
+  },
+  {
+   "slug": "voorwaarden",
+   "menu": "Voorwaarden",
+   "titel": "Algemene voorwaarden",
+   "foto": "",
+   "tekst": "Concept, controleer en pas aan vóór gebruik.\n\nAfspraken: kom op tijd. Annuleren kan kosteloos tot 24 uur van tevoren; daarna kan een deel van het tarief worden berekend.\n\nGezondheid en gedrag: meld vooraf medische klachten, huidproblemen, loopsheid of bijtgedrag.\n\nVacht: bij ernstige klitten kan kort scheren nodig zijn. Dat gebeurt in overleg en kan extra kosten.\n\nVlooien: bij vlooien kunnen kosten voor ontsmetting worden berekend."
+  }
+ ],
+ "huisregels": "Kom op het afgesproken tijdstip.\nLaat je hond vooraf goed uit.\nMeld gezondheids- of gedragsproblemen.\nBreng je hond vlooienvrij.\nAnnuleren kan tot 24 uur van tevoren.",
+ "galerij": [
+  {
+   "foto": "images/galerij-1.avif",
+   "stock": ""
+  },
+  {
+   "foto": "images/galerij-2.avif",
+   "stock": ""
+  },
+  {
+   "foto": "images/galerij-3.avif",
+   "stock": ""
+  },
+  {
+   "foto": "images/galerij-4.avif",
+   "stock": ""
+  },
+  {
+   "foto": "images/galerij-5.avif",
+   "stock": ""
+  },
+  {
+   "foto": "images/galerij-6.avif",
+   "stock": ""
+  }
+ ]
 }

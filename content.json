@@ -6,7 +6,7 @@
    "menu": "Home",
    "titel": "Fris geknipt, rustig geholpen",
    "foto": "https://images.pexels.com/photos/19145874/pexels-photo-19145874.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben [JE NAAM] en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter."
+   "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben Noor en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter."
   },
   {
    "slug": "behandelingen",
@@ -48,7 +48,7 @@
    "menu": "Contact",
    "titel": "Contact",
    "foto": "https://images.pexels.com/photos/28730603/pexels-photo-28730603.jpeg?auto=compress&cs=tinysrgb&w=1200",
-   "tekst": "Adres: [ADRES]\nTelefoon: [TELEFOON]\nE-mail: [E-MAIL]\n\nOpeningstijden: [DAGEN EN TIJDEN]"
+   "tekst": "Adres: Voorbeeldstraat 12, 1234 AB Voorbeelddorp\nTelefoon: 06 00 00 00 00\nE-mail: info@salonplukje.example\n\nOpeningstijden: dinsdag t/m zaterdag van 9.00 tot 17.00 uur"
   },
   {
    "slug": "voorwaarden",

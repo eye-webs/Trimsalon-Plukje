@@ -3,55 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trimsalon</title>
+<title>Home | Salon Plukje</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;600&display=swap">
-<style>
-body{margin:0;background:#EEF3EF;color:#16322F;font:18px/1.6 Inter,sans-serif}
-h1,h2,h3,strong{font-family:'Bricolage Grotesque',sans-serif;margin:0 0 12px}
-h1{font-size:clamp(40px,7vw,64px);line-height:1.05}h2{font-size:36px}
-a{color:inherit;text-decoration:none}p{white-space:pre-line;overflow-wrap:anywhere}
-.w{max-width:1120px;margin:auto;padding:40px 24px}
-.r{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
-.r>*{flex:1 1 280px}
-nav.r>*{flex:0 0 auto}nav.r{justify-content:space-between;padding-bottom:0}
-.f{height:480px;background:#CFDDD6 center/cover;border-radius:24px}
-.boog{border-radius:260px 260px 24px 24px}
-.knop{display:inline-block;background:#F2B63D;padding:14px 30px;border-radius:40px;font-weight:600}
-.kaart .f{height:200px;margin-bottom:16px}
-.kaart{background:#fff;border-radius:24px;padding:28px;align-self:stretch}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.g .f{height:300px}
-nav a{margin-right:18px;display:inline-block}nav a[aria-current]{border-bottom:3px solid #F2B63D}
-.donker{background:#16322F;color:#EEF3EF}
-</style>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg">
 </head>
 <body>
-<nav class="w"><strong id="naam"></strong><div id="menu"></div></nav>
+<body data-p="home">
+<nav class="w"><strong id="naam">Salon Plukje</strong><div id="menu"></div></nav>
 <main id="m"></main>
-<footer class="donker"><div class="w">Foto's: Pexels. <a href="#voorwaarden">Algemene voorwaarden</a></div></footer>
-<script>
-const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
-const foto=(u,c)=>{const e=el('div','f '+(c||''));if(u)e.style.backgroundImage=`url("${encodeURI(u)}")`;return e};
-const link=(h,x,c)=>{const a=el('a',c,x);a.href='#'+h;return a};
-fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
- function toon(){
-  const p=C.paginas.find(p=>'#'+p.slug===location.hash)||C.paginas[0];
-  document.title=p.menu+' | '+C.naam;naam.textContent=C.naam;
-  menu.replaceChildren(...C.paginas.filter(q=>q.slug!=='voorwaarden').map(q=>{const a=link(q.slug,q.menu);if(q===p)a.setAttribute('aria-current','page');return a}));
-  const kop=el('section','w r'),t=el('div');
-  t.append(el('h1','',p.titel),el('p','',p.tekst));
-  if(p.slug!=='contact')t.append(link('contact','Maak een afspraak','knop'));
-  kop.append(t);if(p.foto)kop.append(foto(p.foto,p.slug==='home'?'boog':''));
-  m.replaceChildren(kop);
-  const blok=(titel,kind)=>{const s=el('section','w');if(titel)s.append(el('h2','',titel));s.append(kind);m.append(s)};
-  if(p.slug==='home'||p.slug==='behandelingen'){const r=el('div','r');
-   C.paginas.filter(q=>['puppy','trimbeurt','overige'].includes(q.slug)).forEach(q=>{const k=el('div','kaart');k.append(foto(q.foto),el('h3','',q.titel),link(q.slug,'Lees meer','knop'));r.append(k)});
-   blok('Behandelingen',r)}
-  if(p.slug==='home')blok('Huisregels',el('p','',C.huisregels));
-  if(p.slug==='fotos'){const g=el('div','g');C.galerij.forEach(x=>g.append(foto(x.foto)));blok('',g)}
-  scrollTo(0,0);
- }
- addEventListener('hashchange',toon);toon();
-});
-</script>
+<footer class="donker"><div class="w">Foto's: Pexels. <a href="voorwaarden.html">Algemene voorwaarden</a></div></footer>
+<script src="site.js"></script>
 </body>
 </html>

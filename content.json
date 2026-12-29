@@ -5,41 +5,41 @@
    "slug": "home",
    "menu": "Home",
    "titel": "Fris geknipt, rustig geholpen",
-   "foto": "",
+   "foto": "images/home.avif",
    "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben Noor en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter.",
-   "stock": "images/home.avif"
+   "stock": ""
   },
   {
    "slug": "behandelingen",
    "menu": "Behandelingen",
    "titel": "Behandelingen",
-   "foto": "",
+   "foto": "images/behandelingen.avif",
    "tekst": "Elke hond is anders. Daarom stemmen we de verzorging af op vacht en karakter. Kies hieronder een behandeling.",
-   "stock": "images/behandelingen.avif"
+   "stock": ""
   },
   {
    "slug": "puppy",
    "menu": "Puppygewenning",
    "titel": "Puppygewenning",
-   "foto": "",
+   "foto": "images/puppy.avif",
    "tekst": "Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.\n\nPrijs: [PRIJS]",
-   "stock": "images/puppy.avif"
+   "stock": ""
   },
   {
    "slug": "trimbeurt",
    "menu": "Volledige trimbeurt",
    "titel": "Volledige trimbeurt",
-   "foto": "",
+   "foto": "images/trimbeurt.avif",
    "tekst": "Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.\n\nPrijs: vanaf [PRIJS], afhankelijk van grootte en vacht.",
-   "stock": "images/trimbeurt.avif"
+   "stock": ""
   },
   {
    "slug": "overige",
    "menu": "Losse behandelingen",
    "titel": "Losse behandelingen",
-   "foto": "",
+   "foto": "images/overige.avif",
    "tekst": "Wassen en drogen: [PRIJS]\nOntwollen: [PRIJS]\nOntklitten: [PRIJS]\nNagels knippen: [PRIJS]",
-   "stock": "images/overige.avif"
+   "stock": ""
   },
   {
    "slug": "fotos",
@@ -52,9 +52,9 @@
    "slug": "contact",
    "menu": "Contact",
    "titel": "Contact",
-   "foto": "",
+   "foto": "images/contact.avif",
    "tekst": "Adres: Voorbeeldstraat 12, 1234 AB Voorbeelddorp\nTelefoon: 06 00 00 00 00\nE-mail: info@salonplukje.example\n\nOpeningstijden: dinsdag t/m zaterdag van 9.00 tot 17.00 uur",
-   "stock": "images/contact.avif"
+   "stock": ""
   },
   {
    "slug": "voorwaarden",
@@ -67,28 +67,28 @@
  "huisregels": "Kom op het afgesproken tijdstip.\nLaat je hond vooraf goed uit.\nMeld gezondheids- of gedragsproblemen.\nBreng je hond vlooienvrij.\nAnnuleren kan tot 24 uur van tevoren.",
  "galerij": [
   {
-   "foto": "",
-   "stock": "images/galerij-1.avif"
+   "foto": "images/galerij-1.avif",
+   "stock": ""
   },
   {
-   "foto": "",
-   "stock": "images/galerij-2.avif"
+   "foto": "images/galerij-2.avif",
+   "stock": ""
   },
   {
-   "foto": "",
-   "stock": "images/galerij-3.avif"
+   "foto": "images/galerij-3.avif",
+   "stock": ""
   },
   {
-   "foto": "",
-   "stock": "images/galerij-4.avif"
+   "foto": "images/galerij-4.avif",
+   "stock": ""
   },
   {
-   "foto": "",
-   "stock": "images/galerij-5.avif"
+   "foto": "images/galerij-5.avif",
+   "stock": ""
   },
   {
-   "foto": "",
-   "stock": "images/galerij-6.avif"
+   "foto": "images/galerij-6.avif",
+   "stock": ""
   }
  ]
 }

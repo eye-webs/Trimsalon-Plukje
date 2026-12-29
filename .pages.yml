@@ -9,20 +9,20 @@ content:
     format: json
     fields:
       - {name: naam, label: Naam van de salon, type: string}
-      - {name: titel, label: Grote kop, type: string}
-      - {name: intro, label: Korte introductie, type: text}
-      - {name: grote_foto, label: Grote foto, type: image}
-      - name: diensten
-        label: Diensten
+      - name: paginas
+        label: Pagina's
         type: object
         list: true
         fields:
-          - {name: titel, label: Titel, type: string}
+          - {name: slug, type: string, hidden: true}
+          - {name: menu, label: Naam in menu, type: string}
+          - {name: titel, label: Kop, type: string}
+          - {name: foto, label: Foto, type: image}
           - {name: tekst, label: Tekst, type: text}
-      - {name: over_titel, label: Kop over ons, type: string}
-      - {name: over_tekst, label: Tekst over ons, type: text}
-      - {name: over_foto, label: Foto over ons, type: image}
-      - {name: adres, label: Adres, type: string}
-      - {name: telefoon, label: Telefoon, type: string}
-      - {name: email, label: E-mail, type: string}
-      - {name: tijden, label: Openingstijden, type: text}
+      - {name: huisregels, label: Huisregels, type: text}
+      - name: galerij
+        label: Fotogalerij
+        type: object
+        list: true
+        fields:
+          - {name: foto, label: Foto, type: image}

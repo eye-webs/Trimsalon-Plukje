@@ -1,6 +1,82 @@
 {
- "naam":"Salon Plukje","titel":"Fris geknipt, rustig geholpen","intro":"Een kleine trimsalon waar elke hond de tijd krijgt.","grote_foto":"",
- "diensten":[{"titel":"Wassen en föhnen","tekst":"Een zacht bad en een droge, pluizige vacht."},{"titel":"Knippen en plukken","tekst":"Een model dat past bij ras en vacht."},{"titel":"Nagels en oren","tekst":"Kleine verzorging, ook los te boeken."}],
- "over_titel":"Eén hond tegelijk","over_tekst":"Geen drukte en geen lange wachttijd in een bench. Je hond wordt in alle rust verzorgd.","over_foto":"",
- "adres":"Vul hier het adres in","telefoon":"Vul hier het telefoonnummer in","email":"Vul hier het e-mailadres in","tijden":"Vul hier de openingstijden in"
+ "naam": "Salon Plukje",
+ "paginas": [
+  {
+   "slug": "home",
+   "menu": "Home",
+   "titel": "Fris geknipt, rustig geholpen",
+   "foto": "https://images.pexels.com/photos/19145874/pexels-photo-19145874.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "tekst": "Welkom bij Salon Plukje, een kleine trimsalon aan huis. Hier is er tijd en aandacht voor één hond tegelijk, zodat je viervoeter ontspannen blijft en fris weer naar buiten gaat.\n\nEven voorstellen: ik ben [JE NAAM] en ik verzorg je hond met geduld, passend bij zijn ras, vacht en karakter."
+  },
+  {
+   "slug": "behandelingen",
+   "menu": "Behandelingen",
+   "titel": "Behandelingen",
+   "foto": "https://images.pexels.com/photos/6131149/pexels-photo-6131149.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "tekst": "Elke hond is anders. Daarom stemmen we de verzorging af op vacht en karakter. Kies hieronder een behandeling."
+  },
+  {
+   "slug": "puppy",
+   "menu": "Puppygewenning",
+   "titel": "Puppygewenning",
+   "foto": "https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "tekst": "Een eerste bezoek is spannend. Je pup maakt spelenderwijs kennis met water, föhn, borstel en de trimtafel. We stoppen op tijd, zodat het een fijne ervaring blijft.\n\nPrijs: [PRIJS]"
+  },
+  {
+   "slug": "trimbeurt",
+   "menu": "Volledige trimbeurt",
+   "titel": "Volledige trimbeurt",
+   "foto": "https://images.pexels.com/photos/6131580/pexels-photo-6131580.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "tekst": "Van neus tot staart: wassen, föhnen, borstelen, knippen of scheren, nagels en oren.\n\nPrijs: vanaf [PRIJS], afhankelijk van grootte en vacht."
+  },
+  {
+   "slug": "overige",
+   "menu": "Losse behandelingen",
+   "titel": "Losse behandelingen",
+   "foto": "https://images.pexels.com/photos/6131161/pexels-photo-6131161.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "tekst": "Wassen en drogen: [PRIJS]\nOntwollen: [PRIJS]\nOntklitten: [PRIJS]\nNagels knippen: [PRIJS]"
+  },
+  {
+   "slug": "fotos",
+   "menu": "Foto's",
+   "titel": "Foto's",
+   "foto": "",
+   "tekst": "Een kijkje in de salon."
+  },
+  {
+   "slug": "contact",
+   "menu": "Contact",
+   "titel": "Contact",
+   "foto": "https://images.pexels.com/photos/28730603/pexels-photo-28730603.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "tekst": "Adres: [ADRES]\nTelefoon: [TELEFOON]\nE-mail: [E-MAIL]\n\nOpeningstijden: [DAGEN EN TIJDEN]"
+  },
+  {
+   "slug": "voorwaarden",
+   "menu": "Voorwaarden",
+   "titel": "Algemene voorwaarden",
+   "foto": "",
+   "tekst": "Concept, controleer en pas aan vóór gebruik.\n\nAfspraken: kom op tijd. Annuleren kan kosteloos tot 24 uur van tevoren; daarna kan een deel van het tarief worden berekend.\n\nGezondheid en gedrag: meld vooraf medische klachten, huidproblemen, loopsheid of bijtgedrag.\n\nVacht: bij ernstige klitten kan kort scheren nodig zijn. Dat gebeurt in overleg en kan extra kosten.\n\nVlooien: bij vlooien kunnen kosten voor ontsmetting worden berekend."
+  }
+ ],
+ "huisregels": "Kom op het afgesproken tijdstip.\nLaat je hond vooraf goed uit.\nMeld gezondheids- of gedragsproblemen.\nBreng je hond vlooienvrij.\nAnnuleren kan tot 24 uur van tevoren.",
+ "galerij": [
+  {
+   "foto": "https://images.pexels.com/photos/21952862/pexels-photo-21952862.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+   "foto": "https://images.pexels.com/photos/19145879/pexels-photo-19145879.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+   "foto": "https://images.pexels.com/photos/23542061/pexels-photo-23542061.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+   "foto": "https://images.pexels.com/photos/8530860/pexels-photo-8530860.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+   "foto": "https://images.pexels.com/photos/12283472/pexels-photo-12283472.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  },
+  {
+   "foto": "https://images.pexels.com/photos/19145894/pexels-photo-19145894.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  }
+ ]
 }

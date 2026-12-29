@@ -17,24 +17,40 @@ nav.r>*{flex:0 0 auto}nav.r{justify-content:space-between;padding-bottom:0}
 .f{height:480px;background:#CFDDD6 center/cover;border-radius:24px}
 .boog{border-radius:260px 260px 24px 24px}
 .knop{display:inline-block;background:#F2B63D;padding:14px 30px;border-radius:40px;font-weight:600}
+.kaart .f{height:200px;margin-bottom:16px}
 .kaart{background:#fff;border-radius:24px;padding:28px;align-self:stretch}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.g .f{height:300px}
+nav a{margin-right:18px;display:inline-block}nav a[aria-current]{border-bottom:3px solid #F2B63D}
 .donker{background:#16322F;color:#EEF3EF}
 </style>
 </head>
 <body>
-<nav class="w r"><strong data-t="naam"></strong><span><a href="#diensten">Diensten</a> &nbsp; <a href="#contact">Contact</a></span></nav>
-<header class="w r"><div><h1 data-t="titel"></h1><p data-t="intro"></p><a class="knop" href="#contact">Maak een afspraak</a></div><div class="f boog" data-f="grote_foto"></div></header>
-<section class="w" id="diensten"><h2>Wat we doen</h2><div class="r" id="lijst"></div></section>
-<section class="donker"><div class="w r"><div class="f" data-f="over_foto"></div><div><h2 data-t="over_titel"></h2><p data-t="over_tekst"></p></div></div></section>
-<footer class="w r" id="contact"><div><h3>Contact</h3><p data-t="adres"></p><p data-t="telefoon"></p><p data-t="email"></p></div><div><h3>Openingstijden</h3><p data-t="tijden"></p></div></footer>
+<nav class="w"><strong id="naam"></strong><div id="menu"></div></nav>
+<main id="m"></main>
+<footer class="donker"><div class="w">Foto's: Pexels. <a href="#voorwaarden">Algemene voorwaarden</a></div></footer>
 <script>
-fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(c=>{
-  document.title=c.naam;
-  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=c[e.dataset.t]||'');
-  document.querySelectorAll('[data-f]').forEach(e=>{const f=c[e.dataset.f];if(f)e.style.backgroundImage=`url("${encodeURI(f)}")`});
-  (c.diensten||[]).forEach(d=>{const k=document.createElement('div');k.className='kaart';
-    for(const [tag,v] of [['h3',d.titel],['p',d.tekst]]){const e=document.createElement(tag);e.textContent=v||'';k.append(e)}
-    document.getElementById('lijst').append(k)});
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const foto=(u,c)=>{const e=el('div','f '+(c||''));if(u)e.style.backgroundImage=`url("${encodeURI(u)}")`;return e};
+const link=(h,x,c)=>{const a=el('a',c,x);a.href='#'+h;return a};
+fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
+ function toon(){
+  const p=C.paginas.find(p=>'#'+p.slug===location.hash)||C.paginas[0];
+  document.title=p.menu+' | '+C.naam;naam.textContent=C.naam;
+  menu.replaceChildren(...C.paginas.filter(q=>q.slug!=='voorwaarden').map(q=>{const a=link(q.slug,q.menu);if(q===p)a.setAttribute('aria-current','page');return a}));
+  const kop=el('section','w r'),t=el('div');
+  t.append(el('h1','',p.titel),el('p','',p.tekst));
+  if(p.slug!=='contact')t.append(link('contact','Maak een afspraak','knop'));
+  kop.append(t);if(p.foto)kop.append(foto(p.foto,p.slug==='home'?'boog':''));
+  m.replaceChildren(kop);
+  const blok=(titel,kind)=>{const s=el('section','w');if(titel)s.append(el('h2','',titel));s.append(kind);m.append(s)};
+  if(p.slug==='home'||p.slug==='behandelingen'){const r=el('div','r');
+   C.paginas.filter(q=>['puppy','trimbeurt','overige'].includes(q.slug)).forEach(q=>{const k=el('div','kaart');k.append(foto(q.foto),el('h3','',q.titel),link(q.slug,'Lees meer','knop'));r.append(k)});
+   blok('Behandelingen',r)}
+  if(p.slug==='home')blok('Huisregels',el('p','',C.huisregels));
+  if(p.slug==='fotos'){const g=el('div','g');C.galerij.forEach(x=>g.append(foto(x.foto)));blok('',g)}
+  scrollTo(0,0);
+ }
+ addEventListener('hashchange',toon);toon();
 });
 </script>
 </body>
